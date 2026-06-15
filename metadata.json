@@ -1,0 +1,6 @@
+{
+  "name": "Personal Task Reminder Agent",
+  "description": "An AI-powered task agent that accepts tasks, manages deadlines, suggests optimized daily schedules, and flags overdue, today, and upcoming items.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
